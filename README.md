@@ -22,7 +22,7 @@ Visit `http://localhost:8000`.
 1. Open repository **Settings → Pages**.
 2. Choose **Deploy from a branch**.
 3. Select **main** and **/(root)**, then Save.
-4. Wait for publishing.
+4. Wait for publishing
 
 Expected URL: https://arafat-shuvo.github.io/website_for_NGO/
 
